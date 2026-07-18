@@ -4,23 +4,23 @@ const PROJECTS = [
   {
     id: 1,
     label: "Featured Project",
-    title: "NeuraWeb – Futuristic AI Website Landing Design",
+    title: "Trader's Journal",
     description:
-      "A sleek, dark-themed AI-powered landing page concept built in Figma. Designed for modern startups and futuristic digital products, it features glowing neon visuals, immersive UI, and a dynamic tone. The design encapsulates the cutting-edge possibilities of AI and tech, offering a glimpse into the future of online experiences for tech-forward companies.",
-    image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=80",
+      "A comprehensive trading journal application that help traders record, analyze and improve their trading performance. It provides features for tracking trades, analyzing strategies, analytics and gaining insights into trading behavior.",
+    image: "/trading-journal.png",
     liveUrl: "#",
     imageLeft: false,
   },
-  {
-    id: 2,
-    label: "Featured Project",
-    title: "Apple Vision Pro – HR Software Design",
-    description:
-      "A futuristic HR software concept designed for Apple Vision Pro, built in Figma to reimagine attendance, leave tracking, and employee experience – all in one immersive interface.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-    liveUrl: "#",
-    imageLeft: true,
-  },
+  // {
+  //   id: 2,
+  //   label: "Featured Project",
+  //   title: "Apple Vision Pro – HR Software Design",
+  //   description:
+  //     "A futuristic HR software concept designed for Apple Vision Pro, built in Figma to reimagine attendance, leave tracking, and employee experience – all in one immersive interface.",
+  //   image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+  //   liveUrl: "#",
+  //   imageLeft: true,
+  // },
 ];
 
 function ProjectCard({ label, title, description, image, liveUrl, imageLeft }: any) {

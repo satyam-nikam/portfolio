@@ -29,7 +29,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-[#0b0016]/40 border-b border-purple-500/10">
       <div className="max-w-6xl mx-auto px-6 h-25 flex items-center justify-between">
         <span className="font-playwrite text-lg tracking-[0.2em] text-purple-200/90 font-medium select-none">
-          Full Stack Developer
+          Satyam Nikam
         </span>
         <ul className="flex items-center gap-8 list-none">
           {links.map((link) => (

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const TYPED_WORDS = ["React Developer", "Java/React Full Stack Dev", "Frontend Developer"];
+const TYPED_WORDS = ["React Developer", "MERN Stack Developer", "Frontend Developer"];
 
 function useTypewriter(words:any, speed = 100, pause = 1500) {
   const [display, setDisplay] = useState("");
