@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 export default function Navbar() {
   const [active, setActive] = useState("home");
-  const links = ["home", "experience", "lab", "about"];
+  const links = ["home", "experience", "lab", "skills", "about"];
 
   useEffect(() => {
     const observers: IntersectionObserver[] = [];

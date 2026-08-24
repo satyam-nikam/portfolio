@@ -3,6 +3,7 @@ import ContactSection from "./components/about";
 import HeroSection from "./components/hero";
 import Navbar from "./components/navbar";
 import ProjectsSection from "./components/projects";
+import Skill from "./components/skill";
 import WorkExperience from "./components/work";
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
       <HeroSection />
       <WorkExperience />
       <ProjectsSection />
+      <Skill />
       <ContactSection />
     </div>
   );
